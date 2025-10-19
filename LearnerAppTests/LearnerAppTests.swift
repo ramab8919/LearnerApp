@@ -1,0 +1,16 @@
+//
+//  LearnerAppTests.swift
+//  LearnerAppTests
+//
+//  Created by راما بدر بن جامع on 26/04/1447 AH.
+//
+
+import Testing
+
+struct LearnerAppTests {
+
+    @Test func example() async throws {
+        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+    }
+
+}
